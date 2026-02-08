@@ -37,7 +37,7 @@ contract PointsHook is BaseHook, ERC1155 {
         });
     }
 
-    function uri(uint256) public view override returns (string memory) {
+    function uri(uint256) public pure override returns (string memory) {
         return "https://api.example.com/token/{id}";
     }
 
